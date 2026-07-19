@@ -51,25 +51,27 @@ print(" your branch is ", branch_name)
 # Question 7
 # Take your CGPA from the user
 
-user_cgpa = int(input("Enter your cgpa : "))
+user_cgpa = float(input("Enter your cgpa : "))
 print("Your cgpa is ", user_cgpa)
 
 # Question 8
 # Print all information together
 
-name = input("Enter Name : ")
-age = int(input("Enter Age : "))
-college = input("Enter College : ")
-branch = input("Enter Branch : ")
-cgpa = float(input("Enter CGPA : "))
-hobby = input("Enter hobby : ")
-language = input("Entet your Favourite language:")
+name = input("Enter Name: ")
+age = int(input("Enter Age: "))
+school_name = input("Enter School Name: ")
+college = input("Enter College: ")
+branch = input("Enter Branch: ")
+cgpa = float(input("Enter CGPA: "))
+hobby = input("Enter Hobby: ")
+language = input("Enter Favourite Language: ")
 
 print("\n------ DETAILS ------")
-print("Name :", name)
-print("Age :", age)
-print("College :", college)
-print("Branch :", branch)
-print("CGPA :", cgpa)
-print("hobby :", hobby)
-print("Favourite language:",language)
+print("Name               :", name)
+print("Age                :", age)
+print("School             :", school_name)
+print("College            :", college)
+print("Branch             :", branch)
+print("CGPA               :", cgpa)
+print("Hobby              :", hobby)
+print("Favourite Language :", language)
