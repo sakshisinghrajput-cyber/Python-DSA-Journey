@@ -1,0 +1,15 @@
+x = 10
+
+print("Initial:", x)
+
+x += 5
+print("After += :", x)
+
+x -= 2
+print("After -= :", x)
+
+x *= 3
+print("After *= :", x)
+
+x /= 2
+print("After /= :", x)
